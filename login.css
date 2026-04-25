@@ -1,0 +1,66 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #f5e09a;
+    height: 100vh;
+}
+
+.login{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.login-2{
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    border: solid 2px white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px white;
+    flex-direction: column;
+    background: url("images.jpeg");
+    min-height: 100vh;
+    min-width: 100%;
+}
+
+::placeholder{
+    color: white;
+    opacity: 1;
+}
+
+input:hover{
+    border: solid 2px aqua;
+}
+
+input{
+    margin: 10px;
+     padding: 10px;
+    border: solid 2px white;
+    border-radius: 10px;
+    outline: none;
+    transition: 0.5s;
+    background: none;
+    color: white;
+}
+
+.login-btn{
+    padding: 10px;
+    border: solid 2px white;
+    border-radius: 10%;
+    background: none;
+    color: white;
+    transition: 0.5s;
+}
+
+.login-btn:hover{
+    background-color: white;
+    color: black;
+}
